@@ -12,14 +12,16 @@ void draw(){
   
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
   ellipse(50,50,100,80);
-  
-
+  ellipse(50,130,100,85);
+  ellipse(50,200,100,100);
+  ellipse(25,50,20,20);
+  ellipse(75,50,20,20);
 }
 
 //🟡Extra FUN Features Ms. Hall Added
 //Proceed with Caution (and Curiosity!)
 
-var fillR = 255;
+var fillR = 300;
 var fillG = 0;
 var fillB = 255;
 
